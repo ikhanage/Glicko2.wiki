@@ -1,3 +1,4 @@
+# Classes
 
 **GlickoPlayer(double rating = 1500, double ratingDeviation = 350, double volatility = 0.06)**
 
