@@ -1,0 +1,3 @@
+The Glicko-2 rating system was created by [http://www.glicko.net/glicko.html](Mark Glickman).  It is an algorithm which can  be used to determine a player's strength.
+
+[This pape](http://www.glicko.net/glicko/glicko2.pdf) was used as a basis to test the implementation and create the unit tests.  Note: The  answers don't match exactly because my implementation uses more decimal places than the example in the paper but the results only differed marginally.
